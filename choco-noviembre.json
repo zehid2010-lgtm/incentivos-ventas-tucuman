@@ -1,66 +1,66 @@
 {
-  "periodo": "2026-11",
+  "periodo": "2026-12",
+  "corte": "02/12/2026",
   "avanceReporte": {
-    "clientesBase": 348,
-    "choco1L": 110,
-    "choco200ml": 200,
+    "clientesBase": 202,
+    "choco1L": 27,
+    "choco200ml": 32,
     "porRuta": [
       {
         "ruta": "40",
-        "clientesBase": 88,
-        "choco1L": 34,
-        "choco200ml": 58
+        "clientesBase": 54,
+        "choco1L": 13,
+        "choco200ml": 20
       },
       {
         "ruta": "41",
-        "clientesBase": 90,
-        "choco1L": 22,
-        "choco200ml": 49
+        "clientesBase": 50,
+        "choco1L": 2,
+        "choco200ml": 4
       },
       {
         "ruta": "42",
-        "clientesBase": 86,
-        "choco1L": 31,
-        "choco200ml": 46
+        "clientesBase": 51,
+        "choco1L": 5,
+        "choco200ml": 1
       },
       {
         "ruta": "43",
-        "clientesBase": 84,
-        "choco1L": 23,
-        "choco200ml": 47
+        "clientesBase": 47,
+        "choco1L": 7,
+        "choco200ml": 7
       }
     ]
   },
   "conteoCampoMinado": {
-    "clientesBase": 348,
-    "choco1L": 110,
-    "choco200ml": 200,
+    "clientesBase": 202,
+    "choco1L": 27,
+    "choco200ml": 32,
     "porRuta": [
       {
         "ruta": "40",
-        "clientesBase": 88,
-        "choco1L": 34,
-        "choco200ml": 58
+        "clientesBase": 54,
+        "choco1L": 13,
+        "choco200ml": 20
       },
       {
         "ruta": "41",
-        "clientesBase": 90,
-        "choco1L": 22,
-        "choco200ml": 49
+        "clientesBase": 50,
+        "choco1L": 2,
+        "choco200ml": 4
       },
       {
         "ruta": "42",
-        "clientesBase": 86,
-        "choco1L": 31,
-        "choco200ml": 46
+        "clientesBase": 51,
+        "choco1L": 5,
+        "choco200ml": 1
       },
       {
         "ruta": "43",
-        "clientesBase": 84,
-        "choco1L": 23,
-        "choco200ml": 47
+        "clientesBase": 47,
+        "choco1L": 7,
+        "choco200ml": 7
       }
     ]
-  },
-  "updatedAt": "2026-11-29T12:31:24.426134+00:00"
+  }
 }
