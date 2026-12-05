@@ -22,10 +22,11 @@ jobs:
           fetch-depth: 0
           ref: main
 
-      - name: Validar y actualizar reporte Choco de noviembre
+      - name: Validar y actualizar reporte Choco
         run: |
           python - <<'PY'
           import json
+          import re
           import os
           import subprocess
           from datetime import datetime, timezone
@@ -37,8 +38,9 @@ jobs:
           if not isinstance(payload, dict):
               raise ValueError("Carga inválida: falta client_payload.data.")
 
-          if payload.get("periodo") != "2026-11":
-              raise ValueError("Se requiere el reporte Choco de noviembre 2026.")
+          periodo = payload.get("periodo")
+          if not isinstance(periodo, str) or not re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", periodo):
+              raise ValueError("Periodo inválido: se requiere AAAA-MM.")
 
           routes = {"40", "41", "42", "43"}
           metrics = ("clientesBase", "choco1L", "choco200ml")
@@ -78,6 +80,10 @@ jobs:
           path = "choco-noviembre.json"
           with open(path, "r", encoding="utf-8") as f:
               current = json.load(f)
+
+          if current.get("periodo", "") > periodo:
+              print("Reporte de un periodo anterior; se conserva el vigente.")
+              raise SystemExit(0)
 
           def same_metrics(previous):
               return previous.get("periodo") == incoming["periodo"] and all(
