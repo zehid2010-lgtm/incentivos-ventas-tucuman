@@ -1,1 +1,66 @@
-{"periodo":"2026-12","corte":"03/12/2026","avanceReporte":{"clientesBase":262,"choco1L":51,"choco200ml":55,"porRuta":[{"ruta":"40","clientesBase":69,"choco1L":21,"choco200ml":29},{"ruta":"41","clientesBase":70,"choco1L":8,"choco200ml":12},{"ruta":"42","clientesBase":62,"choco1L":9,"choco200ml":3},{"ruta":"43","clientesBase":61,"choco1L":13,"choco200ml":11}]},"conteoCampoMinado":{"clientesBase":262,"choco1L":51,"choco200ml":55,"porRuta":[{"ruta":"40","clientesBase":69,"choco1L":21,"choco200ml":29},{"ruta":"41","clientesBase":70,"choco1L":8,"choco200ml":12},{"ruta":"42","clientesBase":62,"choco1L":9,"choco200ml":3},{"ruta":"43","clientesBase":61,"choco1L":13,"choco200ml":11}]}}
+{
+  "periodo": "2026-12",
+  "avanceReporte": {
+    "clientesBase": 295,
+    "choco1L": 67,
+    "choco200ml": 70,
+    "porRuta": [
+      {
+        "ruta": "40",
+        "clientesBase": 74,
+        "choco1L": 30,
+        "choco200ml": 34
+      },
+      {
+        "ruta": "41",
+        "clientesBase": 77,
+        "choco1L": 10,
+        "choco200ml": 16
+      },
+      {
+        "ruta": "42",
+        "clientesBase": 70,
+        "choco1L": 12,
+        "choco200ml": 8
+      },
+      {
+        "ruta": "43",
+        "clientesBase": 74,
+        "choco1L": 15,
+        "choco200ml": 12
+      }
+    ]
+  },
+  "conteoCampoMinado": {
+    "clientesBase": 295,
+    "choco1L": 67,
+    "choco200ml": 70,
+    "porRuta": [
+      {
+        "ruta": "40",
+        "clientesBase": 74,
+        "choco1L": 30,
+        "choco200ml": 34
+      },
+      {
+        "ruta": "41",
+        "clientesBase": 77,
+        "choco1L": 10,
+        "choco200ml": 16
+      },
+      {
+        "ruta": "42",
+        "clientesBase": 70,
+        "choco1L": 12,
+        "choco200ml": 8
+      },
+      {
+        "ruta": "43",
+        "clientesBase": 74,
+        "choco1L": 15,
+        "choco200ml": 12
+      }
+    ]
+  },
+  "updatedAt": "2026-12-05T14:31:24.274297+00:00"
+}
