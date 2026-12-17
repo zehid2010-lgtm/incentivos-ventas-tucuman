@@ -166,6 +166,43 @@ jobs:
                   print("Coca Zero sin cambios.")
           else:
               print("El flujo no envió cocaZero: se mantiene la última cobertura real.")
+          # Validar detalle Choco y conservar acumulados del mismo mes.
+          choco = payload.get("chocoClientes")
+          if choco is not None:
+              cut = datetime.strptime(choco["corte"], "%d/%m/%Y")
+              if cut.strftime("%Y-%m") != periodo:
+                  raise ValueError("Corte Choco incompatible con periodo.")
+              rows = choco["clientes"]
+              seen = set()
+              for row in rows:
+                  if (not isinstance(row, list) or len(row) != 5 or row[0] not in routes
+                      or not isinstance(row[1], str) or not row[1].strip()
+                      or any(type(v) is not int or v not in (0, 1) for v in row[2:4])
+                      or not isinstance(row[4], str) or row[1] in seen):
+                      raise ValueError("Detalle Choco inválido o duplicado.")
+                  seen.add(row[1])
+              for route in routes:
+                  subset = [row for row in rows if row[0] == route]
+                  expected = next(row for row in incoming["conteoCampoMinado"]["porRuta"] if row["ruta"] == route)
+                  if (len(subset), sum(row[2] for row in subset), sum(row[3] for row in subset)) != (expected["clientesBase"], expected["choco200ml"], expected["choco1L"]):
+                      raise ValueError("Detalle Choco no coincide con resumen.")
+              choco_path = "choco-clientes.json"
+              with open(choco_path, encoding="utf-8") as f:
+                  previous = json.load(f)
+              old_cut = datetime.strptime(previous["corte"], "%d/%m/%Y")
+              if cut >= old_cut:
+                  old = {str(row[1]): row for row in previous["clientes"]} if cut.strftime("%Y-%m") == old_cut.strftime("%Y-%m") else {}
+                  for row in rows:
+                      prior = old.get(row[1])
+                      if prior:
+                          row[2] = max(row[2], prior[2])
+                          row[3] = max(row[3], prior[3])
+                      old[row[1]] = row
+                  with open(choco_path, "w", encoding="utf-8") as f:
+                      json.dump({"corte": choco["corte"], "clientes": sorted(old.values(), key=lambda row: (row[0], str(row[1])))}, f, ensure_ascii=False, separators=(",", ":"))
+                      f.write("\n")
+          else:
+              print("Sin detalle Choco; se conserva el corte anterior.")
           PY
 
       - name: Guardar cambios
@@ -173,7 +210,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add choco-noviembre.json coca-zero.json
+          git add choco-noviembre.json coca-zero.json choco-clientes.json
 
           if git diff --cached --quiet; then
             echo "No hay cambios para guardar."
