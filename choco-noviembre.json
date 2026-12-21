@@ -2,7 +2,7 @@
   "periodo": "2026-12",
   "avanceReporte": {
     "clientesBase": 346,
-    "choco1L": 177,
+    "choco1L": 178,
     "choco200ml": 197,
     "porRuta": [
       {
@@ -14,7 +14,7 @@
       {
         "ruta": "41",
         "clientesBase": 90,
-        "choco1L": 39,
+        "choco1L": 40,
         "choco200ml": 57
       },
       {
@@ -33,7 +33,7 @@
   },
   "conteoCampoMinado": {
     "clientesBase": 346,
-    "choco1L": 177,
+    "choco1L": 178,
     "choco200ml": 197,
     "porRuta": [
       {
@@ -45,7 +45,7 @@
       {
         "ruta": "41",
         "clientesBase": 90,
-        "choco1L": 39,
+        "choco1L": 40,
         "choco200ml": 57
       },
       {
@@ -62,5 +62,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19T13:26:46.320684+00:00"
+  "updatedAt": "2026-12-21T10:51:56.555161+00:00"
 }
