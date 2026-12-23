@@ -2,65 +2,65 @@
   "periodo": "2026-12",
   "avanceReporte": {
     "clientesBase": 346,
-    "choco1L": 179,
-    "choco200ml": 198,
+    "choco1L": 181,
+    "choco200ml": 203,
     "porRuta": [
       {
         "ruta": "40",
-        "clientesBase": 84,
-        "choco1L": 52,
+        "clientesBase": 85,
+        "choco1L": 53,
         "choco200ml": 52
       },
       {
         "ruta": "41",
         "clientesBase": 90,
-        "choco1L": 41,
+        "choco1L": 42,
         "choco200ml": 57
       },
       {
         "ruta": "42",
         "clientesBase": 86,
         "choco1L": 42,
-        "choco200ml": 42
+        "choco200ml": 44
       },
       {
         "ruta": "43",
-        "clientesBase": 86,
+        "clientesBase": 85,
         "choco1L": 44,
-        "choco200ml": 47
+        "choco200ml": 50
       }
     ]
   },
   "conteoCampoMinado": {
     "clientesBase": 346,
-    "choco1L": 179,
-    "choco200ml": 198,
+    "choco1L": 181,
+    "choco200ml": 203,
     "porRuta": [
       {
         "ruta": "40",
-        "clientesBase": 84,
-        "choco1L": 52,
+        "clientesBase": 85,
+        "choco1L": 53,
         "choco200ml": 52
       },
       {
         "ruta": "41",
         "clientesBase": 90,
-        "choco1L": 41,
+        "choco1L": 42,
         "choco200ml": 57
       },
       {
         "ruta": "42",
         "clientesBase": 86,
         "choco1L": 42,
-        "choco200ml": 42
+        "choco200ml": 44
       },
       {
         "ruta": "43",
-        "clientesBase": 86,
+        "clientesBase": 85,
         "choco1L": 44,
-        "choco200ml": 47
+        "choco200ml": 50
       }
     ]
   },
-  "updatedAt": "2026-12-22T12:30:54.377126+00:00"
+  "updatedAt": "2026-12-23T18:57:29.737897+00:00"
 }
