@@ -347,7 +347,8 @@
  const [report, detail] = await Promise.all([load("./choco-noviembre.json"),load("./choco-clientes.json")]);
  const data = {...report, clientes: detail.clientes};
  const productArt=JSON.parse(document.getElementById("choco-art").textContent);
- const products=[['Choco 200 ml','choco200ml',60,3],['Choco 1 L','choco1L',45,2]];
+ // El detalle exportado tiene el orden [ruta, código, choco200ml, choco1L, cliente].
+ const products=[['Choco 200 ml','choco200ml',60,2],['Choco 1 L','choco1L',45,3]];
  const view=0;
  const pct=(n,b)=>(100*n/b).toLocaleString('es-AR',{maximumFractionDigits:2})+'%';
  let route='41',limit=5;
