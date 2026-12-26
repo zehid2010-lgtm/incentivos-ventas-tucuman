@@ -50,10 +50,10 @@
 <section class="surface" id="fc0-detalle" hidden><button type="button" class="cursor-interaction" id="fc0-volver">← Volver al avance</button><h3 id="fc0-titulo">Clientes de la ruta</h3>
 <div class="controls">
 <label>Producto <select id="fc0-producto"><option value="0">Choco 200 ml</option><option value="1">Choco 1 L</option></select></label>
-<label>Estado <select id="fc0-estado"><option value="0">Pendientes</option><option value="1">Compradores</option><option value="all">Todos</option></select></label>
+<label>Estado <select id="fc0-estado"><option value="all" selected>Todos</option><option value="0">Pendientes</option><option value="1">Compradores</option></select></label>
 <label>Buscar <input id="fc0-buscar" type="search" placeholder="Nombre o código"></label>
 </div>
-<p id="fc0-cuenta" aria-live="polite"></p><ul id="fc0-clientes"></ul><button type="button" class="cursor-interaction" id="fc0-mas" hidden>Ver más clientes</button>
+<p id="fc0-cuenta" aria-live="polite"></p><ul id="fc0-clientes"></ul>
 </section>
 </main>
 </div>
@@ -351,7 +351,7 @@
  const products=[['Choco 200 ml','choco200ml',60,2],['Choco 1 L','choco1L',45,3]];
  const view=0;
  const pct=(n,b)=>(100*n/b).toLocaleString('es-AR',{maximumFractionDigits:2})+'%';
- let route='41',limit=5;
+ let route='41';
  const overview=root.querySelector('.overview');
  function showClients(show){
   for(const section of [overview,get('mesa'),get('cobertura')])section.hidden=show;
@@ -398,26 +398,27 @@
    ];
    return '<div class="indicator"><span>'+name+'</span>'+indicators[view]+'</div>';
   }).join('');
-  button.addEventListener('click',()=>{route=row.ruta;limit=5;render();showClients(true)});
+  button.addEventListener('click',()=>{route=row.ruta;get('estado').value='all';get('buscar').value='';render();showClients(true)});
   get('rutas').append(button);
  }
  function render(){
   for(const button of get('rutas').children)button.setAttribute('aria-pressed',String(button.dataset.route===route));
   const [name,, ,index]=products[Number(get('producto').value)];
   const status=get('estado').value;
-  const search=get('buscar').value.trim().toLocaleLowerCase('es');
-  const rows=data.clientes.filter(r=>r[0]===route&&(status==='all'||String(r[index])===status)&&(r[1].includes(search)||String(r[4]||'').toLocaleLowerCase('es').includes(search)));
+  const normalize=value=>String(value??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('es').trim();
+  const search=normalize(get('buscar').value);
+  const routeRows=data.clientes.filter(r=>r[0]===route);
+  const buyers=routeRows.filter(r=>r[index]===1).length;
+  const rows=routeRows.filter(r=>(status==='all'||String(r[index])===status)&&(normalize(r[1]).includes(search)||normalize(r[4]).includes(search)));
   get('titulo').textContent='Clientes · Ruta '+route;
-  get('cuenta').textContent=rows.length+' coincidencias · '+name+
+  get('cuenta').textContent=rows.length+' de '+routeRows.length+' clientes · '+buyers+' compradores · '+(routeRows.length-buyers)+' pendientes · '+name+
     (detail.corte ? ' · Corte del listado '+detail.corte : '');
-  get('clientes').replaceChildren(...rows.slice(0,limit).map(r=>{
+  get('clientes').replaceChildren(...rows.map(r=>{
    const li=document.createElement('li'),label=document.createElement('span'),code=document.createElement('small'),badge=document.createElement('b');
    label.textContent=r[4]||r[1];code.textContent=r[1];label.append(code);badge.textContent=r[index]?'Comprador':'Pendiente';badge.className=r[index]?'cliente-comprador':'cliente-pendiente';li.append(label,badge);return li;
   }));
-  get('mas').hidden=rows.length<=limit;
  }
- for(const id of ['producto','estado','buscar'])get(id).addEventListener('input',()=>{limit=5;render()});
- get('mas').addEventListener('click',()=>{limit+=10;render()});
+ for(const id of ['producto','estado','buscar'])get(id).addEventListener('input',render);
  render();
 })().catch(error => {
  console.error(error);
