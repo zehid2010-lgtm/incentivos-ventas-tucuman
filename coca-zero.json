@@ -1,58 +1,40 @@
 {
-  "corte": "29/12/2026",
+  "corte": "30/12/2026",
   "rutas": {
     "40": [
       85,
-      74
+      75
     ],
     "41": [
       90,
-      80
+      81
     ],
     "42": [
       87,
-      75
+      76
     ],
     "43": [
       85,
-      80
+      81
     ]
   },
   "clientes": [
     [
       "40",
-      "3100959",
-      "QUIROGA OSVALDO MILTON",
-      1
+      "3135458",
+      "MOLINA MIRIAN CELESTE",
+      0
     ],
     [
       "40",
-      "3101161",
-      "MARTINEZ TORRES VICTOR MANUEL",
-      1
-    ],
-    [
-      "40",
-      "3101212",
-      "CARMENA MARCELO RAMON",
-      1
+      "3162430",
+      "PALOMINO AGUSTIN",
+      0
     ],
     [
       "40",
       "3101723",
       "SOTELO MIGUEL ANGEL",
-      1
-    ],
-    [
-      "40",
-      "3105375",
-      "ACUÑA WALTER RAUL",
-      1
-    ],
-    [
-      "40",
-      "3110211",
-      "CARMENA MARCELO RAMON",
       1
     ],
     [
@@ -75,33 +57,9 @@
     ],
     [
       "40",
-      "3134195",
-      "EG PUNTO MARKET S. A. S.",
-      1
-    ],
-    [
-      "40",
-      "3134285",
-      "CORONEL MARIA FLORENCIA",
-      1
-    ],
-    [
-      "40",
       "3134299",
       "FERNANDEZ MAHMOUD NABIL AGUSTI",
       0
-    ],
-    [
-      "40",
-      "3134312",
-      "MORIN TRUJILLO MATIAS",
-      1
-    ],
-    [
-      "40",
-      "3134510",
-      "PEREZ LAURENTI LUCIANO ANDRES",
-      1
     ],
     [
       "40",
@@ -111,15 +69,9 @@
     ],
     [
       "40",
-      "3134985",
-      "ZAMORANO NOELIA MARCELA",
-      1
-    ],
-    [
-      "40",
       "3135245",
       "SILVA JORGELINA DEL VALLE",
-      0
+      1
     ],
     [
       "40",
@@ -135,56 +87,14 @@
     ],
     [
       "40",
-      "3135452",
-      "FIGUEROA DARDO ANTONIO",
-      1
-    ],
-    [
-      "40",
-      "3135458",
-      "MOLINA MIRIAN CELESTE",
-      0
-    ],
-    [
-      "40",
-      "3135487",
-      "BERNENGO SHEILA ANDREA",
-      0
-    ],
-    [
-      "40",
-      "3135845",
-      "CARMENA MARCELO RAMON",
-      1
-    ],
-    [
-      "40",
       "3135959",
       "FLORES MARIA CELESTE",
       1
     ],
     [
       "40",
-      "3135978",
-      "LOBO VILLAGRAN NATALIA DANIELA",
-      1
-    ],
-    [
-      "40",
-      "3136011",
-      "CARMENA MARCELO RAMON",
-      1
-    ],
-    [
-      "40",
       "3136052",
       "NAVARRO JULIANA ESTEFANIA",
-      1
-    ],
-    [
-      "40",
-      "3136270",
-      "CARMENA MARCELO RAMON",
       1
     ],
     [
@@ -197,12 +107,6 @@
       "40",
       "3136373",
       "DIAZ ELENA DEL CARMEN",
-      1
-    ],
-    [
-      "40",
-      "3136438",
-      "CACERES CLAUDIA BEATRIZ",
       1
     ],
     [
@@ -237,20 +141,8 @@
     ],
     [
       "40",
-      "3137141",
-      "LA ESQUINA MARKET S. A. S.",
-      1
-    ],
-    [
-      "40",
       "3137220",
       "ECHENIQUE ALEJANDRO MIGUEL F",
-      1
-    ],
-    [
-      "40",
-      "3137255",
-      "BLASCO ESTEBAN DANIEL",
       1
     ],
     [
@@ -263,24 +155,6 @@
       "40",
       "3139502",
       "MILHEM HNOS S. DE HECHO",
-      1
-    ],
-    [
-      "40",
-      "3139678",
-      "GCG DISTRIBUCIONES S. R. L.",
-      0
-    ],
-    [
-      "40",
-      "3139708",
-      "NORTE LACTEOS S. A. S.",
-      1
-    ],
-    [
-      "40",
-      "3139865",
-      "GONZALEZ MIGUEL ANGEL",
       1
     ],
     [
@@ -303,32 +177,8 @@
     ],
     [
       "40",
-      "3146070",
-      "CARMONA VERONICA ALEJANDRA",
-      1
-    ],
-    [
-      "40",
-      "3149882",
-      "ALDERETE ROSARIO ISABEL",
-      1
-    ],
-    [
-      "40",
       "3151425",
       "GARCIA VICENTE",
-      1
-    ],
-    [
-      "40",
-      "3155022",
-      "SALUSTROS MANUEL",
-      1
-    ],
-    [
-      "40",
-      "3161083",
-      "LA ESQUINA MARKET S. A. S.",
       1
     ],
     [
@@ -339,27 +189,9 @@
     ],
     [
       "40",
-      "3161218",
-      "CACERES DOMINGO RUBEN",
-      0
-    ],
-    [
-      "40",
-      "3161445",
-      "AUTOSERVICIO SAN RAMON SRL",
-      1
-    ],
-    [
-      "40",
       "3161446",
       "AUTOSERVICIO SAN RAMON SRL",
       1
-    ],
-    [
-      "40",
-      "3162430",
-      "PALOMINO AGUSTIN",
-      0
     ],
     [
       "40",
@@ -393,32 +225,8 @@
     ],
     [
       "40",
-      "3185880",
-      "CARMENA MARCELO RAMON",
-      0
-    ],
-    [
-      "40",
       "3187462",
       "JUAREZ FRANCO GUSTAVO",
-      1
-    ],
-    [
-      "40",
-      "3191487",
-      "FIGUEROA OLGA PATRICIA DE FATI",
-      1
-    ],
-    [
-      "40",
-      "3193565",
-      "MORIN TRUJILLO MATIAS",
-      1
-    ],
-    [
-      "40",
-      "3193727",
-      "FERNANDEZ JOSE LUIS",
       1
     ],
     [
@@ -447,26 +255,248 @@
     ],
     [
       "40",
-      "3195198",
-      "GUAJIMA S.R.L",
-      1
-    ],
-    [
-      "40",
       "3195518",
       "MILHEM HNO S.DE HECHO DE ALI",
       1
     ],
     [
       "40",
-      "3195754",
-      "ALVAREZ AMALIA AHURORA",
+      "3196014",
+      "SILVA JORGELINA DEL VALLE",
       1
     ],
     [
       "40",
-      "3196014",
-      "SILVA JORGELINA DEL VALLE",
+      "3197966",
+      "MEDINA MANUEL ANTONIO",
+      1
+    ],
+    [
+      "40",
+      "3198492",
+      "ANDRADA ALEXIA STAEFANIA",
+      0
+    ],
+    [
+      "40",
+      "3199686",
+      "COMERCIALIZADORA RIVADAVIA SRL",
+      1
+    ],
+    [
+      "40",
+      "3199830",
+      "SINGH MANDEEP",
+      1
+    ],
+    [
+      "40",
+      "3139678",
+      "GCG DISTRIBUCIONES S. R. L.",
+      0
+    ],
+    [
+      "40",
+      "3161083",
+      "LA ESQUINA MARKET S. A. S.",
+      1
+    ],
+    [
+      "40",
+      "3199566",
+      "LEAL HECTOR FABIAN",
+      1
+    ],
+    [
+      "40",
+      "3100959",
+      "QUIROGA OSVALDO MILTON",
+      1
+    ],
+    [
+      "40",
+      "3101161",
+      "MARTINEZ TORRES VICTOR MANUEL",
+      1
+    ],
+    [
+      "40",
+      "3101212",
+      "CARMENA MARCELO RAMON",
+      1
+    ],
+    [
+      "40",
+      "3105375",
+      "ACUÑA WALTER RAUL",
+      1
+    ],
+    [
+      "40",
+      "3110211",
+      "CARMENA MARCELO RAMON",
+      1
+    ],
+    [
+      "40",
+      "3134195",
+      "EG PUNTO MARKET S. A. S.",
+      1
+    ],
+    [
+      "40",
+      "3134285",
+      "CORONEL MARIA FLORENCIA",
+      1
+    ],
+    [
+      "40",
+      "3134312",
+      "MORIN TRUJILLO MATIAS",
+      1
+    ],
+    [
+      "40",
+      "3134510",
+      "PEREZ LAURENTI LUCIANO ANDRES",
+      1
+    ],
+    [
+      "40",
+      "3134985",
+      "ZAMORANO NOELIA MARCELA",
+      1
+    ],
+    [
+      "40",
+      "3135452",
+      "FIGUEROA DARDO ANTONIO",
+      1
+    ],
+    [
+      "40",
+      "3135487",
+      "BERNENGO SHEILA ANDREA",
+      0
+    ],
+    [
+      "40",
+      "3135845",
+      "CARMENA MARCELO RAMON",
+      1
+    ],
+    [
+      "40",
+      "3135978",
+      "LOBO VILLAGRAN NATALIA DANIELA",
+      1
+    ],
+    [
+      "40",
+      "3136011",
+      "CARMENA MARCELO RAMON",
+      1
+    ],
+    [
+      "40",
+      "3136270",
+      "CARMENA MARCELO RAMON",
+      1
+    ],
+    [
+      "40",
+      "3136438",
+      "CACERES CLAUDIA BEATRIZ",
+      1
+    ],
+    [
+      "40",
+      "3137141",
+      "LA ESQUINA MARKET S. A. S.",
+      1
+    ],
+    [
+      "40",
+      "3137255",
+      "BLASCO ESTEBAN DANIEL",
+      1
+    ],
+    [
+      "40",
+      "3139708",
+      "NORTE LACTEOS S. A. S.",
+      1
+    ],
+    [
+      "40",
+      "3139865",
+      "GONZALEZ MIGUEL ANGEL",
+      1
+    ],
+    [
+      "40",
+      "3146070",
+      "CARMONA VERONICA ALEJANDRA",
+      1
+    ],
+    [
+      "40",
+      "3149882",
+      "ALDERETE ROSARIO ISABEL",
+      1
+    ],
+    [
+      "40",
+      "3155022",
+      "SALUSTROS MANUEL",
+      1
+    ],
+    [
+      "40",
+      "3161218",
+      "CACERES DOMINGO RUBEN",
+      0
+    ],
+    [
+      "40",
+      "3161445",
+      "AUTOSERVICIO SAN RAMON SRL",
+      1
+    ],
+    [
+      "40",
+      "3185880",
+      "CARMENA MARCELO RAMON",
+      0
+    ],
+    [
+      "40",
+      "3191487",
+      "FIGUEROA OLGA PATRICIA DE FATI",
+      1
+    ],
+    [
+      "40",
+      "3193565",
+      "MORIN TRUJILLO MATIAS",
+      1
+    ],
+    [
+      "40",
+      "3193727",
+      "FERNANDEZ JOSE LUIS",
+      1
+    ],
+    [
+      "40",
+      "3195198",
+      "GUAJIMA S.R.L",
+      1
+    ],
+    [
+      "40",
+      "3195754",
+      "ALVAREZ AMALIA AHURORA",
       1
     ],
     [
@@ -489,36 +519,6 @@
     ],
     [
       "40",
-      "3197966",
-      "MEDINA MANUEL ANTONIO",
-      1
-    ],
-    [
-      "40",
-      "3198492",
-      "ANDRADA ALEXIA STAEFANIA",
-      0
-    ],
-    [
-      "40",
-      "3199566",
-      "LEAL HECTOR FABIAN",
-      1
-    ],
-    [
-      "40",
-      "3199686",
-      "COMERCIALIZADORA RIVADAVIA SRL",
-      1
-    ],
-    [
-      "40",
-      "3199830",
-      "SINGH MANDEEP",
-      1
-    ],
-    [
-      "40",
       "3199966",
       "ALBARRACIN FACUNDO NICOLAS",
       1
@@ -527,24 +527,6 @@
       "40",
       "3199972",
       "CARMENA MARCELO RAMOM",
-      1
-    ],
-    [
-      "41",
-      "3101452",
-      "FERNANDEZ KARINA NORA",
-      1
-    ],
-    [
-      "41",
-      "3110107",
-      "CHAVES ROQUE FRANCISCO",
-      1
-    ],
-    [
-      "41",
-      "3115685",
-      "DI MANNO ANGEL LORENZO",
       1
     ],
     [
@@ -567,26 +549,8 @@
     ],
     [
       "41",
-      "3134088",
-      "ORELLANA FRANCO DARIO",
-      1
-    ],
-    [
-      "41",
-      "3134283",
-      "BAUVICK BEBIDAS S. A. S.",
-      0
-    ],
-    [
-      "41",
       "3134399",
       "CORDOBA LORENA VERONICA",
-      1
-    ],
-    [
-      "41",
-      "3134486",
-      "KANTILEVER S. A. S.",
       1
     ],
     [
@@ -606,12 +570,6 @@
       "3134776",
       "GARCIA GERARDO NICOLAS",
       0
-    ],
-    [
-      "41",
-      "3134820",
-      "IRAMAIN ROCIO JANETH",
-      1
     ],
     [
       "41",
@@ -669,24 +627,6 @@
     ],
     [
       "41",
-      "3135963",
-      "ZURITA BLANCA MERCEDES",
-      0
-    ],
-    [
-      "41",
-      "3136062",
-      "CARMENA MARCELO RAMON",
-      1
-    ],
-    [
-      "41",
-      "3136168",
-      "CARMENA MARCELO RAMON",
-      1
-    ],
-    [
-      "41",
       "3136231",
       "ROJAS FACUNDO LEONARDO",
       1
@@ -701,12 +641,6 @@
       "41",
       "3136393",
       "ARQUEZ ABEL ERNESTO",
-      1
-    ],
-    [
-      "41",
-      "3136797",
-      "MUNDO DE BEBIDAS S. R. L.",
       1
     ],
     [
@@ -729,32 +663,8 @@
     ],
     [
       "41",
-      "3139425",
-      "TEJEDA PABLO AGUSTIN",
-      1
-    ],
-    [
-      "41",
-      "3139623",
-      "FAR-PEP SOCIEDAD DE HECHO",
-      1
-    ],
-    [
-      "41",
-      "3139659",
-      "ALEM 500 S A",
-      1
-    ],
-    [
-      "41",
       "3139682",
       "YOU SHOP S. A. S.",
-      1
-    ],
-    [
-      "41",
-      "3139893",
-      "AZA#A S. A. S.",
       1
     ],
     [
@@ -765,20 +675,8 @@
     ],
     [
       "41",
-      "3140038",
-      "BOULLHESEN JOSE RICARDO",
-      1
-    ],
-    [
-      "41",
       "3158350",
       "SANTA CRUZ VIRGINIA NATALIA",
-      1
-    ],
-    [
-      "41",
-      "3161146",
-      "ALE GREGORIO MOISES",
       1
     ],
     [
@@ -813,26 +711,14 @@
     ],
     [
       "41",
-      "3161291",
-      "PIZZERIA YEYO S. A. S.",
-      1
-    ],
-    [
-      "41",
       "3161447",
       "AUTOSERVICIO SAN RAMON SRL",
-      0
+      1
     ],
     [
       "41",
       "3161709",
       "SUPER ALEM S. A. S.",
-      1
-    ],
-    [
-      "41",
-      "3162344",
-      "PANCHUQUE S.R.L",
       1
     ],
     [
@@ -849,8 +735,206 @@
     ],
     [
       "41",
+      "3177553",
+      "ABRAHAM LEILA YESICA",
+      0
+    ],
+    [
+      "41",
+      "3185546",
+      "BRITO BENIGNA SOLEDAD",
+      1
+    ],
+    [
+      "41",
+      "3191290",
+      "ANGALADA HECTOR ANTONIO",
+      0
+    ],
+    [
+      "41",
+      "3191777",
+      "SURTIDO S.R.L",
+      0
+    ],
+    [
+      "41",
+      "3192202",
+      "TARI ANGEL HUMBERTO",
+      1
+    ],
+    [
+      "41",
+      "3194292",
+      "CASTRO PATRICIA DE LAS MERCEDE",
+      1
+    ],
+    [
+      "41",
+      "3194449",
+      "JIMENEZ JUAN CARLOS",
+      1
+    ],
+    [
+      "41",
+      "3194575",
+      "JACOBO JOSE ANDRES",
+      1
+    ],
+    [
+      "41",
+      "3194633",
+      "BRANDAN PABLO DANIEL",
+      1
+    ],
+    [
+      "41",
+      "3195830",
+      "ORTIZ CARLOS ADRIAN",
+      1
+    ],
+    [
+      "41",
+      "3197374",
+      "GONZALEZ ANDREA VIVIANA",
+      1
+    ],
+    [
+      "41",
+      "3197575",
+      "FERES CARLOS ALEJANDRO",
+      1
+    ],
+    [
+      "41",
+      "3199293",
+      "QUISDE IDALDA",
+      1
+    ],
+    [
+      "41",
+      "3161146",
+      "ALE GREGORIO MOISES",
+      1
+    ],
+    [
+      "41",
+      "3162344",
+      "PANCHUQUE S.R.L",
+      1
+    ],
+    [
+      "41",
+      "3115685",
+      "DI MANNO ANGEL LORENZO",
+      1
+    ],
+    [
+      "41",
+      "3134283",
+      "BAUVICK BEBIDAS S. A. S.",
+      0
+    ],
+    [
+      "41",
+      "3136062",
+      "CARMENA MARCELO RAMON",
+      1
+    ],
+    [
+      "41",
+      "3140038",
+      "BOULLHESEN JOSE RICARDO",
+      1
+    ],
+    [
+      "41",
       "3176945",
       "CYCOMAT SRL",
+      1
+    ],
+    [
+      "41",
+      "3187880",
+      "GARCIA RUBEN ANTONIO",
+      1
+    ],
+    [
+      "41",
+      "3101452",
+      "FERNANDEZ KARINA NORA",
+      1
+    ],
+    [
+      "41",
+      "3110107",
+      "CHAVES ROQUE FRANCISCO",
+      1
+    ],
+    [
+      "41",
+      "3134088",
+      "ORELLANA FRANCO DARIO",
+      1
+    ],
+    [
+      "41",
+      "3134486",
+      "KANTILEVER S. A. S.",
+      1
+    ],
+    [
+      "41",
+      "3134820",
+      "IRAMAIN ROCIO JANETH",
+      1
+    ],
+    [
+      "41",
+      "3135963",
+      "ZURITA BLANCA MERCEDES",
+      0
+    ],
+    [
+      "41",
+      "3136168",
+      "CARMENA MARCELO RAMON",
+      1
+    ],
+    [
+      "41",
+      "3136797",
+      "MUNDO DE BEBIDAS S. R. L.",
+      1
+    ],
+    [
+      "41",
+      "3139425",
+      "TEJEDA PABLO AGUSTIN",
+      1
+    ],
+    [
+      "41",
+      "3139623",
+      "FAR-PEP SOCIEDAD DE HECHO",
+      1
+    ],
+    [
+      "41",
+      "3139659",
+      "ALEM 500 S A",
+      1
+    ],
+    [
+      "41",
+      "3139893",
+      "AZA#A S. A. S.",
+      1
+    ],
+    [
+      "41",
+      "3161291",
+      "PIZZERIA YEYO S. A. S.",
       1
     ],
     [
@@ -885,26 +969,8 @@
     ],
     [
       "41",
-      "3177553",
-      "ABRAHAM LEILA YESICA",
-      0
-    ],
-    [
-      "41",
       "3178835",
       "GONZALEZ ENRIQUE LUIS",
-      1
-    ],
-    [
-      "41",
-      "3185546",
-      "BRITO BENIGNA SOLEDAD",
-      1
-    ],
-    [
-      "41",
-      "3187880",
-      "GARCIA RUBEN ANTONIO",
       1
     ],
     [
@@ -915,21 +981,9 @@
     ],
     [
       "41",
-      "3191290",
-      "ANGALADA HECTOR ANTONIO",
-      0
-    ],
-    [
-      "41",
       "3191621",
       "TUCUMAN KIOSCOS S.R.L",
       1
-    ],
-    [
-      "41",
-      "3191777",
-      "SURTIDO S.R.L",
-      0
     ],
     [
       "41",
@@ -941,12 +995,6 @@
       "41",
       "3191950",
       "NEME ISA",
-      1
-    ],
-    [
-      "41",
-      "3192202",
-      "TARI ANGEL HUMBERTO",
       1
     ],
     [
@@ -969,32 +1017,8 @@
     ],
     [
       "41",
-      "3194292",
-      "CASTRO PATRICIA DE LAS MERCEDE",
-      1
-    ],
-    [
-      "41",
       "3194331",
       "OLAS DIEGO ROBERTO",
-      1
-    ],
-    [
-      "41",
-      "3194449",
-      "JIMENEZ JUAN CARLOS",
-      1
-    ],
-    [
-      "41",
-      "3194575",
-      "JACOBO JOSE ANDRES",
-      1
-    ],
-    [
-      "41",
-      "3194633",
-      "BRANDAN PABLO DANIEL",
       1
     ],
     [
@@ -1013,12 +1037,6 @@
       "41",
       "3195596",
       "NAGLE CYNTHIA CAROLINA",
-      1
-    ],
-    [
-      "41",
-      "3195830",
-      "ORTIZ CARLOS ADRIAN",
       1
     ],
     [
@@ -1052,51 +1070,21 @@
       1
     ],
     [
-      "41",
-      "3197374",
-      "GONZALEZ ANDREA VIVIANA",
-      1
-    ],
-    [
-      "41",
-      "3197575",
-      "FERES CARLOS ALEJANDRO",
-      1
-    ],
-    [
-      "41",
-      "3199293",
-      "QUISDE IDALDA",
+      "42",
+      "3162402",
+      "SCIANGULA SILVIA PATRICIA DEL",
       1
     ],
     [
       "42",
-      "3100944",
-      "PANIFICACION ALBERTUS S.A.S.",
-      1
-    ],
-    [
-      "42",
-      "3100979",
-      "MARINO MARIA DE LOS ANGELES",
+      "3142835",
+      "FERNANDEZ MARIA LORENA",
       1
     ],
     [
       "42",
       "3101426",
       "GUO HUANG",
-      1
-    ],
-    [
-      "42",
-      "3101482",
-      "BRODERSEN NICOLAS",
-      1
-    ],
-    [
-      "42",
-      "3101776",
-      "DISTRIBUIDORA ANDREA S.R.L.",
       1
     ],
     [
@@ -1115,7 +1103,7 @@
       "42",
       "3110093",
       "INGRAO ALBERTO SEBASTIAN",
-      0
+      1
     ],
     [
       "42",
@@ -1149,26 +1137,8 @@
     ],
     [
       "42",
-      "3133982",
-      "TORRES AGUSTIN LAUTARO",
-      1
-    ],
-    [
-      "42",
       "3134173",
       "CAYBA S.A.S.",
-      1
-    ],
-    [
-      "42",
-      "3134394",
-      "AHUMADA LUIS SANTIAGO",
-      1
-    ],
-    [
-      "42",
-      "3134451",
-      "KHRATA OSSAMEH",
       1
     ],
     [
@@ -1179,32 +1149,8 @@
     ],
     [
       "42",
-      "3134840",
-      "ALDERETE RODRIGO ARIEL",
-      1
-    ],
-    [
-      "42",
       "3135063",
       "LOBO HECTOR JESUS",
-      1
-    ],
-    [
-      "42",
-      "3135071",
-      "LAS CINCO ESQUINAS SAS",
-      1
-    ],
-    [
-      "42",
-      "3135102",
-      "PANIFICACION LAS DELICIAS SRL",
-      0
-    ],
-    [
-      "42",
-      "3135303",
-      "FRADA SAS",
       1
     ],
     [
@@ -1233,56 +1179,14 @@
     ],
     [
       "42",
-      "3135912",
-      "HUAFU MARKET S. A. S",
-      1
-    ],
-    [
-      "42",
       "3135977",
       "ACEVEDO IVAN ROLANDO",
       1
     ],
     [
       "42",
-      "3136171",
-      "DIAZ MARIO ENRIQUE",
-      1
-    ],
-    [
-      "42",
-      "3136455",
-      "HERRERA SILVANA NOELIA",
-      0
-    ],
-    [
-      "42",
-      "3136702",
-      "BUDEGUER MARIA FLORENCIA",
-      1
-    ],
-    [
-      "42",
       "3136765",
       "BOTTINI PEDRO",
-      1
-    ],
-    [
-      "42",
-      "3136940",
-      "SANCHEZ FLORENCIA CECILIA",
-      1
-    ],
-    [
-      "42",
-      "3137023",
-      "PINTO CLAUDIA BEATRIZ",
-      1
-    ],
-    [
-      "42",
-      "3137115",
-      "LEGNAME BARCHINI CHRISTIAN EDG",
       1
     ],
     [
@@ -1295,12 +1199,6 @@
       "42",
       "3137156",
       "ARGA#ARAZ JUAN PABLO",
-      1
-    ],
-    [
-      "42",
-      "3137330",
-      "EL MALIK S. A. S",
       1
     ],
     [
@@ -1323,12 +1221,6 @@
     ],
     [
       "42",
-      "3137580",
-      "RODRIGUEZ FERNANDO FABIAN",
-      1
-    ],
-    [
-      "42",
       "3137612",
       "ORTIZ RICARDO SEBASTIAN",
       1
@@ -1341,44 +1233,8 @@
     ],
     [
       "42",
-      "3139175",
-      "TARTALO ABDONA BEATRIZ",
-      0
-    ],
-    [
-      "42",
       "3139388",
       "BARRIONUEVO ELIANA DEL VALLE",
-      1
-    ],
-    [
-      "42",
-      "3139428",
-      "LA VERDU S. A. S.",
-      1
-    ],
-    [
-      "42",
-      "3139648",
-      "SACCOMANI GUILLERMO RODOLFO",
-      1
-    ],
-    [
-      "42",
-      "3139873",
-      "PAEZ GRACIELA MARGARITA",
-      1
-    ],
-    [
-      "42",
-      "3141157",
-      "JARAMILLO GUILLERMO",
-      1
-    ],
-    [
-      "42",
-      "3142835",
-      "FERNANDEZ MARIA LORENA",
       1
     ],
     [
@@ -1389,20 +1245,8 @@
     ],
     [
       "42",
-      "3153768",
-      "ANDRADA ROSA NOEMI DEL VALLE",
-      1
-    ],
-    [
-      "42",
       "3159832",
       "TALARICO ALBERTO CARLOS A",
-      1
-    ],
-    [
-      "42",
-      "3161178",
-      "MACHADO JUAN JOSE",
       1
     ],
     [
@@ -1413,45 +1257,9 @@
     ],
     [
       "42",
-      "3161702",
-      "BERTRAND MARCELO ROLANDO",
-      0
-    ],
-    [
-      "42",
-      "3162029",
-      "HELGUERA ALBERTO RAUL",
-      0
-    ],
-    [
-      "42",
-      "3162351",
-      "TORRES ALEJO LUCIANO",
-      0
-    ],
-    [
-      "42",
-      "3162402",
-      "SCIANGULA SILVIA PATRICIA DEL",
-      1
-    ],
-    [
-      "42",
-      "3162415",
-      "COLMART DISTRIBUCIONES S. R.",
-      0
-    ],
-    [
-      "42",
       "3170565",
       "NIETO VIVIANA TRINIDAD",
       0
-    ],
-    [
-      "42",
-      "3170688",
-      "ACUÑA PINTO MARCELO FABIAN",
-      1
     ],
     [
       "42",
@@ -1461,32 +1269,8 @@
     ],
     [
       "42",
-      "3174139",
-      "FONTEÑEZ ALFREDO GABRIEL",
-      1
-    ],
-    [
-      "42",
-      "3174500",
-      "CANAL MONICA ROXANA",
-      1
-    ],
-    [
-      "42",
-      "3175162",
-      "PORTILLO CARLOS ARIEL",
-      1
-    ],
-    [
-      "42",
       "3177079",
       "CHEN ZHANGCONG",
-      1
-    ],
-    [
-      "42",
-      "3177365",
-      "HAIDAR RICARDO ANTONIO",
       1
     ],
     [
@@ -1503,26 +1287,8 @@
     ],
     [
       "42",
-      "3191066",
-      "ESTRADA JOSE DARIO",
-      1
-    ],
-    [
-      "42",
       "3191599",
       "TUCUMAN KIOSCO S.R.L",
-      1
-    ],
-    [
-      "42",
-      "3193570",
-      "CORTI GOMEZ NADIA SOLEDAD",
-      1
-    ],
-    [
-      "42",
-      "3193920",
-      "PEREZ BENINI NICOLAS",
       1
     ],
     [
@@ -1535,24 +1301,6 @@
       "42",
       "3194378",
       "ALDERETE FABIO MARTIN",
-      1
-    ],
-    [
-      "42",
-      "3194949",
-      "LUNA MARIA SILVIA",
-      1
-    ],
-    [
-      "42",
-      "3195148",
-      "CHICO DANTE ANTONIO",
-      1
-    ],
-    [
-      "42",
-      "3195677",
-      "ARGAÑARAZ FRANCO DAVID",
       1
     ],
     [
@@ -1587,32 +1335,272 @@
     ],
     [
       "42",
+      "3175162",
+      "PORTILLO CARLOS ARIEL",
+      1
+    ],
+    [
+      "42",
+      "3161178",
+      "MACHADO JUAN JOSE",
+      1
+    ],
+    [
+      "42",
+      "3174139",
+      "FONTEÑEZ ALFREDO GABRIEL",
+      1
+    ],
+    [
+      "42",
+      "3193570",
+      "CORTI GOMEZ NADIA SOLEDAD",
+      1
+    ],
+    [
+      "42",
+      "3100979",
+      "MARINO MARIA DE LOS ANGELES",
+      1
+    ],
+    [
+      "42",
+      "3101482",
+      "BRODERSEN NICOLAS",
+      1
+    ],
+    [
+      "42",
+      "3101776",
+      "DISTRIBUIDORA ANDREA S.R.L.",
+      1
+    ],
+    [
+      "42",
+      "3133982",
+      "TORRES AGUSTIN LAUTARO",
+      1
+    ],
+    [
+      "42",
+      "3134394",
+      "AHUMADA LUIS SANTIAGO",
+      1
+    ],
+    [
+      "42",
+      "3134451",
+      "KHRATA OSSAMEH",
+      1
+    ],
+    [
+      "42",
+      "3134840",
+      "ALDERETE RODRIGO ARIEL",
+      1
+    ],
+    [
+      "42",
+      "3135071",
+      "LAS CINCO ESQUINAS SAS",
+      1
+    ],
+    [
+      "42",
+      "3135102",
+      "PANIFICACION LAS DELICIAS SRL",
+      0
+    ],
+    [
+      "42",
+      "3135303",
+      "FRADA SAS",
+      1
+    ],
+    [
+      "42",
+      "3135912",
+      "HUAFU MARKET S. A. S",
+      1
+    ],
+    [
+      "42",
+      "3136171",
+      "DIAZ MARIO ENRIQUE",
+      1
+    ],
+    [
+      "42",
+      "3136455",
+      "HERRERA SILVANA NOELIA",
+      0
+    ],
+    [
+      "42",
+      "3136702",
+      "BUDEGUER MARIA FLORENCIA",
+      1
+    ],
+    [
+      "42",
+      "3136940",
+      "SANCHEZ FLORENCIA CECILIA",
+      1
+    ],
+    [
+      "42",
+      "3137023",
+      "PINTO CLAUDIA BEATRIZ",
+      1
+    ],
+    [
+      "42",
+      "3137115",
+      "LEGNAME BARCHINI CHRISTIAN EDG",
+      1
+    ],
+    [
+      "42",
+      "3137330",
+      "EL MALIK S. A. S",
+      1
+    ],
+    [
+      "42",
+      "3137580",
+      "RODRIGUEZ FERNANDO FABIAN",
+      1
+    ],
+    [
+      "42",
+      "3139175",
+      "TARTALO ABDONA BEATRIZ",
+      0
+    ],
+    [
+      "42",
+      "3139428",
+      "LA VERDU S. A. S.",
+      1
+    ],
+    [
+      "42",
+      "3139648",
+      "SACCOMANI GUILLERMO RODOLFO",
+      1
+    ],
+    [
+      "42",
+      "3139873",
+      "PAEZ GRACIELA MARGARITA",
+      1
+    ],
+    [
+      "42",
+      "3141157",
+      "JARAMILLO GUILLERMO",
+      1
+    ],
+    [
+      "42",
+      "3153768",
+      "ANDRADA ROSA NOEMI DEL VALLE",
+      1
+    ],
+    [
+      "42",
+      "3161702",
+      "BERTRAND MARCELO ROLANDO",
+      0
+    ],
+    [
+      "42",
+      "3162029",
+      "HELGUERA ALBERTO RAUL",
+      0
+    ],
+    [
+      "42",
+      "3162351",
+      "TORRES ALEJO LUCIANO",
+      0
+    ],
+    [
+      "42",
+      "3162415",
+      "COLMART DISTRIBUCIONES S. R.",
+      0
+    ],
+    [
+      "42",
+      "3170688",
+      "ACUÑA PINTO MARCELO FABIAN",
+      1
+    ],
+    [
+      "42",
+      "3174500",
+      "CANAL MONICA ROXANA",
+      1
+    ],
+    [
+      "42",
+      "3177365",
+      "HAIDAR RICARDO ANTONIO",
+      1
+    ],
+    [
+      "42",
+      "3191066",
+      "ESTRADA JOSE DARIO",
+      1
+    ],
+    [
+      "42",
+      "3193920",
+      "PEREZ BENINI NICOLAS",
+      1
+    ],
+    [
+      "42",
+      "3194949",
+      "LUNA MARIA SILVIA",
+      1
+    ],
+    [
+      "42",
+      "3195148",
+      "CHICO DANTE ANTONIO",
+      1
+    ],
+    [
+      "42",
+      "3195677",
+      "ARGAÑARAZ FRANCO DAVID",
+      1
+    ],
+    [
+      "42",
       "3199835",
       "MONTENEGRO HEBE JOSEFINA",
       1
     ],
     [
-      "43",
-      "3100946",
-      "JIMENEZ LAUTARO",
+      "42",
+      "3100944",
+      "PANIFICACION ALBERTUS S.A.S.",
       1
     ],
     [
       "43",
-      "3101445",
-      "ARGAÑARAZ MANUEL EDUARDO",
+      "3162309",
+      "SILVA MARTA ALICIA",
       1
     ],
     [
       "43",
-      "3101626",
-      "OLMEDO WALTER MAXIMILIANO",
-      1
-    ],
-    [
-      "43",
-      "3101737",
-      "ZAVALIA HUGO DANIEL",
+      "3140021",
+      "ANFUSO SONIA LIRIAN",
       1
     ],
     [
@@ -1629,44 +1617,14 @@
     ],
     [
       "43",
-      "3133715",
-      "WU LIQING",
-      1
-    ],
-    [
-      "43",
-      "3134150",
-      "CORONEL MAURO LEONEL",
-      1
-    ],
-    [
-      "43",
       "3134214",
       "GINARD CLAUDIA INES",
       1
     ],
     [
       "43",
-      "3134286",
-      "AGUERO MIRIAN ALICIA",
-      0
-    ],
-    [
-      "43",
-      "3134468",
-      "GALVAN PAULA ELISA",
-      0
-    ],
-    [
-      "43",
       "3134513",
       "CARMENA MARCELO RAMON",
-      1
-    ],
-    [
-      "43",
-      "3134520",
-      "MATAS THELMA VANESSA",
       1
     ],
     [
@@ -1689,18 +1647,6 @@
     ],
     [
       "43",
-      "3134907",
-      "CORBALAN HUGO GABRIEL",
-      1
-    ],
-    [
-      "43",
-      "3134909",
-      "CARABAJAL CINTHYA MILAGROS",
-      1
-    ],
-    [
-      "43",
       "3134930",
       "LAND TIENDA DE BEBIDAS S. A. S",
       1
@@ -1719,18 +1665,6 @@
     ],
     [
       "43",
-      "3135621",
-      "RAMIREZ ANTONELLA",
-      1
-    ],
-    [
-      "43",
-      "3135927",
-      "SERRANO DANIEL GUSTAVO",
-      1
-    ],
-    [
-      "43",
       "3135951",
       "MOHAMAD JORGE ANDRES",
       1
@@ -1743,62 +1677,14 @@
     ],
     [
       "43",
-      "3136056",
-      "BURGOS GLORIA EL VALLE",
-      1
-    ],
-    [
-      "43",
-      "3136088",
-      "BRITO BRUNO NAHUEL",
-      0
-    ],
-    [
-      "43",
-      "3136145",
-      "SORIA RAMON GREGORIO",
-      1
-    ],
-    [
-      "43",
       "3136151",
       "CAMPO ALVARO GONZALO",
       1
     ],
     [
       "43",
-      "3136936",
-      "CARRERA ROCIO FERNANDA",
-      1
-    ],
-    [
-      "43",
-      "3136966",
-      "ACEVEDO LUZ MARINA",
-      1
-    ],
-    [
-      "43",
       "3137159",
       "CABRAL ALBARO PATRICIO",
-      1
-    ],
-    [
-      "43",
-      "3137598",
-      "RODRIGUEZ VALLEJO MAYRA GISELL",
-      1
-    ],
-    [
-      "43",
-      "3137730",
-      "ALBARRACIN JUAN ALBERTO",
-      1
-    ],
-    [
-      "43",
-      "3138850",
-      "CARABAJAL HERNAN FRANCO",
       1
     ],
     [
@@ -1821,12 +1707,6 @@
     ],
     [
       "43",
-      "3139506",
-      "MERCADOPLAY SHOP S. A. S.",
-      1
-    ],
-    [
-      "43",
       "3139686",
       "YAFAR HECTOR DANIEL",
       1
@@ -1836,12 +1716,6 @@
       "3139775",
       "SANCHEZ MARTIN ALFREDO",
       1
-    ],
-    [
-      "43",
-      "3139855",
-      "GAMARRO DAVID IGNACIO",
-      0
     ],
     [
       "43",
@@ -1857,12 +1731,6 @@
     ],
     [
       "43",
-      "3140021",
-      "ANFUSO SONIA LIRIAN",
-      1
-    ],
-    [
-      "43",
       "3140391",
       "MACHADO JUAN JOSE",
       1
@@ -1871,12 +1739,6 @@
       "43",
       "3141237",
       "HAMDAN DANIEL MARCELO",
-      1
-    ],
-    [
-      "43",
-      "3142720",
-      "DIAZ PEDRO OSCAR",
       1
     ],
     [
@@ -1899,32 +1761,8 @@
     ],
     [
       "43",
-      "3161084",
-      "NIETO LUCIANA",
-      1
-    ],
-    [
-      "43",
-      "3161364",
-      "CARRIZO ROBERTO ANTONIO",
-      1
-    ],
-    [
-      "43",
       "3161464",
       "RICO PABLO ALEJANDRO",
-      1
-    ],
-    [
-      "43",
-      "3161611",
-      "POLICHE CAROLINA STEFANIA",
-      1
-    ],
-    [
-      "43",
-      "3161640",
-      "RAMOS LUCAS DANIEL ALBERTO",
       1
     ],
     [
@@ -1935,44 +1773,8 @@
     ],
     [
       "43",
-      "3162309",
-      "SILVA MARTA ALICIA",
-      1
-    ],
-    [
-      "43",
-      "3162361",
-      "COLIN MIGUEL MATIAS",
-      1
-    ],
-    [
-      "43",
-      "3171130",
-      "VALIENTE ARMANDO GONZALO",
-      1
-    ],
-    [
-      "43",
-      "3177033",
-      "ZHOU MEIZHU",
-      1
-    ],
-    [
-      "43",
       "3177165",
       "MARTINEZ ELIAS RAFAEL",
-      1
-    ],
-    [
-      "43",
-      "3178400",
-      "LEAL REINALDO RUBEN",
-      0
-    ],
-    [
-      "43",
-      "3178446",
-      "LANDIVAR MANUEL ALEJANDRO",
       1
     ],
     [
@@ -1995,20 +1797,8 @@
     ],
     [
       "43",
-      "3191511",
-      "REYNA OSCAR MARIO",
-      1
-    ],
-    [
-      "43",
       "3193244",
       "CARMENA MARCELO RAMON",
-      1
-    ],
-    [
-      "43",
-      "3194056",
-      "ALVAREZ NATALIA DE LOURDES",
       1
     ],
     [
@@ -2025,20 +1815,8 @@
     ],
     [
       "43",
-      "3195005",
-      "TOLEDO CURIA MARIA RENEE",
-      1
-    ],
-    [
-      "43",
       "3195008",
       "GARCIA RICARDO HECTOR",
-      1
-    ],
-    [
-      "43",
-      "3195257",
-      "MATAS THELMA VANESSA",
       1
     ],
     [
@@ -2061,26 +1839,8 @@
     ],
     [
       "43",
-      "3196471",
-      "CARDOZO MARIANELA DAIANA",
-      1
-    ],
-    [
-      "43",
       "3197599",
       "GARCIA MAYRA JESUS",
-      1
-    ],
-    [
-      "43",
-      "3198447",
-      "VERA CARLOS EDUARDO",
-      1
-    ],
-    [
-      "43",
-      "3198663",
-      "LUCE PAN S.R.L",
       1
     ],
     [
@@ -2099,6 +1859,246 @@
       "43",
       "3199879",
       "VALOY ANDRES",
+      1
+    ],
+    [
+      "43",
+      "3101445",
+      "ARGAÑARAZ MANUEL EDUARDO",
+      1
+    ],
+    [
+      "43",
+      "3101626",
+      "OLMEDO WALTER MAXIMILIANO",
+      1
+    ],
+    [
+      "43",
+      "3101737",
+      "ZAVALIA HUGO DANIEL",
+      1
+    ],
+    [
+      "43",
+      "3133715",
+      "WU LIQING",
+      1
+    ],
+    [
+      "43",
+      "3134150",
+      "CORONEL MAURO LEONEL",
+      1
+    ],
+    [
+      "43",
+      "3134286",
+      "AGUERO MIRIAN ALICIA",
+      0
+    ],
+    [
+      "43",
+      "3134468",
+      "GALVAN PAULA ELISA",
+      0
+    ],
+    [
+      "43",
+      "3134520",
+      "MATAS THELMA VANESSA",
+      1
+    ],
+    [
+      "43",
+      "3134907",
+      "CORBALAN HUGO GABRIEL",
+      1
+    ],
+    [
+      "43",
+      "3134909",
+      "CARABAJAL CINTHYA MILAGROS",
+      1
+    ],
+    [
+      "43",
+      "3135621",
+      "RAMIREZ ANTONELLA",
+      1
+    ],
+    [
+      "43",
+      "3135927",
+      "SERRANO DANIEL GUSTAVO",
+      1
+    ],
+    [
+      "43",
+      "3136056",
+      "BURGOS GLORIA EL VALLE",
+      1
+    ],
+    [
+      "43",
+      "3136088",
+      "BRITO BRUNO NAHUEL",
+      0
+    ],
+    [
+      "43",
+      "3136145",
+      "SORIA RAMON GREGORIO",
+      1
+    ],
+    [
+      "43",
+      "3136966",
+      "ACEVEDO LUZ MARINA",
+      1
+    ],
+    [
+      "43",
+      "3137598",
+      "RODRIGUEZ VALLEJO MAYRA GISELL",
+      1
+    ],
+    [
+      "43",
+      "3137730",
+      "ALBARRACIN JUAN ALBERTO",
+      1
+    ],
+    [
+      "43",
+      "3139506",
+      "MERCADOPLAY SHOP S. A. S.",
+      1
+    ],
+    [
+      "43",
+      "3139855",
+      "GAMARRO DAVID IGNACIO",
+      0
+    ],
+    [
+      "43",
+      "3142720",
+      "DIAZ PEDRO OSCAR",
+      1
+    ],
+    [
+      "43",
+      "3161084",
+      "NIETO LUCIANA",
+      1
+    ],
+    [
+      "43",
+      "3161364",
+      "CARRIZO ROBERTO ANTONIO",
+      1
+    ],
+    [
+      "43",
+      "3161640",
+      "RAMOS LUCAS DANIEL ALBERTO",
+      1
+    ],
+    [
+      "43",
+      "3171130",
+      "VALIENTE ARMANDO GONZALO",
+      1
+    ],
+    [
+      "43",
+      "3177033",
+      "ZHOU MEIZHU",
+      1
+    ],
+    [
+      "43",
+      "3178400",
+      "LEAL REINALDO RUBEN",
+      1
+    ],
+    [
+      "43",
+      "3178446",
+      "LANDIVAR MANUEL ALEJANDRO",
+      1
+    ],
+    [
+      "43",
+      "3191511",
+      "REYNA OSCAR MARIO",
+      1
+    ],
+    [
+      "43",
+      "3194056",
+      "ALVAREZ NATALIA DE LOURDES",
+      1
+    ],
+    [
+      "43",
+      "3195005",
+      "TOLEDO CURIA MARIA RENEE",
+      1
+    ],
+    [
+      "43",
+      "3195257",
+      "MATAS THELMA VANESSA",
+      1
+    ],
+    [
+      "43",
+      "3198447",
+      "VERA CARLOS EDUARDO",
+      1
+    ],
+    [
+      "43",
+      "3198663",
+      "LUCE PAN S.R.L",
+      1
+    ],
+    [
+      "43",
+      "3100946",
+      "JIMENEZ LAUTARO",
+      1
+    ],
+    [
+      "43",
+      "3136936",
+      "CARRERA ROCIO FERNANDA",
+      1
+    ],
+    [
+      "43",
+      "3138850",
+      "CARABAJAL HERNAN FRANCO",
+      1
+    ],
+    [
+      "43",
+      "3161611",
+      "POLICHE CAROLINA STEFANIA",
+      1
+    ],
+    [
+      "43",
+      "3196471",
+      "CARDOZO MARIANELA DAIANA",
+      1
+    ],
+    [
+      "43",
+      "3162361",
+      "COLIN MIGUEL MATIAS",
       1
     ]
   ]
